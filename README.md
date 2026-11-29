@@ -5,19 +5,12 @@ Wallpaper engine PKG unpacker/TEX converter, written in C#.
 
 PKG and TEX formats reverse engineered by the original author.
 
-## Building and Running on Linux
+## Running on Linux
+I already compiled the binaries for you so just open the console, cd into the folder and run ./RePkg
+I zipped it for you, here are the following checksums that may interest you:
 
-You must have the .NET 10 SDK installed to build and run this application.
-
-```bash
-# Build the application
-dotnet clean
-dotnet build -c Release
-
-# Run the executable
-./RePKG/bin/Release/net10.0/RePKG help
-# Alternatively, you can run the dll using dotnet
-dotnet ./RePKG/bin/Release/net10.0/RePKG.dll help
+MD5 ```bash
+381a8a4928bb34bc0040a9b1900a5bda
 ```
 
 # Features
