@@ -6,6 +6,7 @@ Wallpaper engine PKG unpacker/TEX converter, written in C#.
 PKG and TEX formats reverse engineered by the original author.
 
 ## Running on Linux
+dotnet10 is spyware so I took the risk and ran it on my own machine, no need to thank me.
 I already compiled the binaries for you so just open the console, cd into the folder and run ./RePkg
 I zipped it for you, here are the following checksums that may interest you:
 
