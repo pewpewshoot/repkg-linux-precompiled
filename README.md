@@ -9,19 +9,15 @@ PKG and TEX formats reverse engineered by the original author.
 I already compiled the binaries for you so just open the console, cd into the folder and run ./RePkg
 I zipped it for you, here are the following checksums that may interest you:
 
-MD5 ```bash
-381a8a4928bb34bc0040a9b1900a5bda
+
 ```
 
-# Features
-- Extract PKG files
-- Convert PKG into wallpaper engine project
-- Convert TEX to image
-- Dump PKG/TEX info
+# Checksums
+- MD5 381a8a4928bb34bc0040a9b1900a5bda
+- SHA1 5ab5dba60859e83c67ba80112861523de2fc2b33
+- SHA256 58c04ac4dedf0ec83a38205ce6ce0f467bc45a7cddca69c914536d5422ba653f
+- SHA512 19d7c45cb29aa0aa15fdae786b5c34d3e5d897860d8c46693ce007dad494a9610d5e359868d44c1462bc1f8f8f775626f5a4ae4423ebc4a746c4dc89f78f6940
 
-### Commands
-- help - shows those commands, use `help "extract"` and `help "info"` to see options for them
-- extract - extracts specified PKG/TEX file, or files from folder
 ```
 -o, --output          (Default: ./output) Output directory
 -i, --ignoreexts      Don't extract files with specified extensions (delimited by comma ",")
