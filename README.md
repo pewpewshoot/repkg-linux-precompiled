@@ -11,12 +11,10 @@ I zipped it for you, here are the following checksums that may interest you:
 
 
 ```
-
-# Checksums
-- MD5 381a8a4928bb34bc0040a9b1900a5bda
-- SHA1 5ab5dba60859e83c67ba80112861523de2fc2b33
-- SHA256 58c04ac4dedf0ec83a38205ce6ce0f467bc45a7cddca69c914536d5422ba653f
-- SHA512 19d7c45cb29aa0aa15fdae786b5c34d3e5d897860d8c46693ce007dad494a9610d5e359868d44c1462bc1f8f8f775626f5a4ae4423ebc4a746c4dc89f78f6940
+ MD5 381a8a4928bb34bc0040a9b1900a5bda
+ SHA1 5ab5dba60859e83c67ba80112861523de2fc2b33
+ SHA256 58c04ac4dedf0ec83a38205ce6ce0f467bc45a7cddca69c914536d5422ba653f
+ SHA512 19d7c45cb29aa0aa15fdae786b5c34d3e5d897860d8c46693ce007dad494a9610d5e359868d44c1462bc1f8f8f775626f5a4ae4423ebc4a746c4dc89f78f6940
 
 ```
 -o, --output          (Default: ./output) Output directory
